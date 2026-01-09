@@ -26,5 +26,5 @@ transition: 0.2s;
 background: #e2e8f0;
 }
 button:hover { background: #cbd5e0; }
-.btn-toggle { grid-column: span 2; background: #4a5568; color: white; }
-.btn-toggle:hover { background: #2d3748; }
+.btn-toggle { grid-column: span 2; background: #d7407a; color: white; }
+.btn-toggle:hover { background: #ec7589; }
