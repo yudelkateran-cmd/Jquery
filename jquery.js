@@ -23,7 +23,20 @@ $(document).ready(
             function(){
                 $("#targetBox").fadeIn(1000)
             }
-        )
+        );
+        //Efectos de Sliding: manipular la altura del elemento (height)
+        //slideUp: reduce gradualmente la altura hasta llegar a 0
+        $("#btnSlideUp").click(
+            function(){
+                $("#targetBox").slideUp();
+            }   
+            );
+         $("#btnSlideDown").click(
+            function(){
+                $("#targetBox").slideDown();
+            }   
+            );
+
     }
 )
 
